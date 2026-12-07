@@ -1,0 +1,6 @@
+services:
+  bikelog:
+    build: .
+    restart: unless-stopped
+    ports: ["8080:8000"]   # No login: run on the local network only, never expose publicly!
+    volumes: ["./data:/data"]

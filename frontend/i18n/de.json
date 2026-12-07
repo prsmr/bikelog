@@ -1,0 +1,14 @@
+{
+ "meta": {
+  "name": "Deutsch",
+  "numberFormat": "de",
+  "dateTokens": {
+   "DD": "TT",
+   "MM": "MM",
+   "YYYY": "JJJJ"
+  }
+ },
+ "units": {},
+ "patterns": [],
+ "strings": {}
+}

@@ -1,0 +1,41 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BikeLog</title><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="alternate icon" href="/favicon.ico"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script>
+// Apply the saved theme before the first paint (avoids a flash of the wrong theme).
+try {
+  var t = localStorage.getItem('bl_theme') || 'auto', a = localStorage.getItem('bl_accent');
+  document.documentElement.dataset.t = t == 'auto' ? (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark') : t;
+  if (a) document.documentElement.style.setProperty('--ac', a);
+} catch (e) {}
+</script><link rel="stylesheet" href="/css/style.css"></head><body>
+<header><a class="logo" href="#/"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="var(--ac)" stroke-width="1.8"><circle cx="5.5" cy="16" r="3.5"/><circle cx="18.5" cy="16" r="3.5"/><path d="M5.5 16 9 8h6l3.5 8M9 8l4 8h-1M15 8l-1-2h-2"/></svg><div><b>BikeLog</b><small>Know your bike.</small></div></a></header>
+<main id="app"></main><div id="toast"></div>
+<footer><span><span id="ver">BikeLog</span> · <a href="https://github.com/prsmr/bikelog" target="_blank" rel="noopener noreferrer" style="padding:0;display:inline">GitHub</a></span><a id="n-set" href="#/settings" title="Einstellungen" aria-label="Einstellungen"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></a></footer>
+<script>
+// Bootstrap: load the language files first (window.LANGUAGES / window.I18N), then the app scripts in order.
+(async () => {
+  const get = async (u) => { const r = await fetch(u); if (!r.ok) throw 0; return r.json(); };
+  // Preferences live on the server: copy them into localStorage (server wins); push local-only values once.
+  try {
+    const srv = await get('/api/settings'), keys = ['bl_theme', 'bl_accent', 'bl_lang', 'bl_datefmt', 'bl_numfmt', 'bl_view', 'bl_currency', 'bl_views'], up = {};
+    for (const k of keys) {
+      if (srv[k] != null) localStorage.setItem(k, srv[k]);
+      else if (localStorage.getItem(k) != null) up[k] = localStorage.getItem(k);
+    }
+    if (Object.keys(up).length) fetch('/api/settings', { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(up) });
+  } catch (e) {}
+  let lang = 'de';
+  try { lang = localStorage.getItem('bl_lang') || 'de'; } catch (e) {}
+  try { window.LANGUAGES = await get('/i18n/languages.json'); } catch (e) {}
+  try { window.I18N = await get('/i18n/' + encodeURIComponent(lang) + '.json'); } catch (e) {}
+  // Classic scripts share one global scope, so the order below matters (see js/README.md).
+  const files = ["core", "ui", "bikes", "settings", "bike-detail", "components", "bike-tabs", "checklist", "wear", "documents", "export", "stock", "maintenance", "tools", "main"];
+  for (const f of files) {
+    await new Promise((ok, fail) => {
+      const s = document.createElement('script');
+      s.src = '/js/' + f + '.js';
+      s.onload = ok; s.onerror = () => fail(new Error('Cannot load ' + f));
+      document.body.append(s);
+    });
+  }
+})();
+</script></body></html>

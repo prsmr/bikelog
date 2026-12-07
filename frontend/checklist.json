@@ -1,0 +1,1169 @@
+{
+ "rhythm": [
+  {
+   "id": "monat",
+   "items": [
+    {
+     "id": "monat.kette_messen_lehre_an_3_stel",
+     "name": "Kette: Verschleiß mit Lehre messen",
+     "tags": [
+      "KETTE"
+     ],
+     "cats": [
+      "Kette"
+     ],
+     "how": "Die Kette an drei unterschiedlichen Stellen mit der Kettenlehre überprüfen und den abgelesenen Verschleiß notieren.",
+     "limit": "0,5 % bei 11/12-fach · 0,75 % bei 8 bis 10-fach"
+    },
+    {
+     "id": "monat.bremsbelaege_mit_taschenlamp",
+     "name": "Bremsbeläge: Belagstärke prüfen (mehr als 1 mm)",
+     "cats": [
+      "Bremsbeläge",
+      "Bremsanlage"
+     ],
+     "how": "Mit einer Taschenlampe in den Bremssattel leuchten und die Restdicke des Belags prüfen. Ist sie nicht eindeutig zu erkennen, die Beläge ausbauen und nachmessen.",
+     "limit": "Unter 1 mm Belag = wechseln. Herstellerangabe Shimano 0,5 mm ist die letzte Reserve",
+     "tags": [
+      "SCHEIBENBREMSE"
+     ]
+    },
+    {
+     "id": "monat.tubeless_rad_schuetteln_gluc",
+     "name": "Reifen: Tubeless-Milch prüfen (Rad schütteln, Gluckern hören)",
+     "tags": [
+      "TUBELESS"
+     ],
+     "cats": [
+      "Reifen"
+     ],
+     "how": "Das Rad kräftig schütteln und auf ein Gluckern der Dichtmilch im Reifen hören. Ist nichts zu hören, ist die Dichtmilch vermutlich eingetrocknet.",
+     "limit": ""
+    },
+    {
+     "id": "monat.schaltung_alle_gaenge_durch_",
+     "name": "Schaltung: alle Gänge durchschalten (kein Rasseln, kein Überspringen)",
+     "tags": [
+      "KETTENSCHALTUNG"
+     ],
+     "cats": [
+      "Schaltwerk",
+      "Schalthebel"
+     ],
+     "how": "Alle Gänge nacheinander durchschalten und dabei auf Rasseln, Überspringen und verzögertes Schalten achten.",
+     "limit": ""
+    },
+    {
+     "id": "monat.licht_reflektoren_klingel",
+     "name": "Beleuchtung: Licht vorne und hinten, Reflektoren prüfen",
+     "cats": [
+      "Beleuchtung"
+     ],
+     "how": "Das Licht vorne und hinten einschalten und prüfen, ob es hell leuchtet. Die Reflektoren auf Vollständigkeit, Verunreinigungen und Beschädigungen kontrollieren.",
+     "limit": "Defekt oder zu schwach = vor der nächsten Fahrt beheben"
+    },
+    {
+     "id": "monat.zubehoer_klingel_und_reflekt",
+     "name": "Zubehör: Klingel und Reflektoren prüfen",
+     "cats": [
+      "Zubehör"
+     ],
+     "how": "Die Klingel betätigen und auf Funktion überprüfen.",
+     "limit": "Fehlt oder defekt = vor der nächsten Fahrt ersetzen"
+    }
+   ]
+  },
+  {
+   "id": "quartal",
+   "items": [
+    {
+     "id": "quartal.rahmen_sichtpruefung",
+     "name": "Rahmen: Sichtprüfung",
+     "how": "Den Rahmen mit einer schräg gehaltenen Lampe absuchen. Schweißnähte, Steuerrohr, Tretlagergehäuse, Ausfallenden und die Innenseite der Kettenstrebe auf Material- und Lackrisse kontrollieren.",
+     "limit": "Lackriss quer zur Belastung = nicht fahren, Werkstatt",
+     "cats": [
+      "Rahmen"
+     ]
+    },
+    {
+     "id": "quartal.rahmen_carbon_auf_delamination_abklopfen",
+     "name": "Rahmen: Carbon auf Delamination abklopfen",
+     "tags": [
+      "CARBON"
+     ],
+     "how": "Den Rahmen Stück für Stück mit einer Münze abklopfen und den Klang jeder Stelle mit dem einer Nachbarstelle vergleichen.",
+     "limit": "Dumpf oder hohl statt hell = Delamination möglich. Findet keine Haarrisse",
+     "cats": [
+      "Rahmen"
+     ]
+    },
+    {
+     "id": "quartal.gabel_carbon_auf_delamination_abklopfen",
+     "name": "Gabel: Carbon auf Delamination abklopfen",
+     "tags": [
+      "CARBON"
+     ],
+     "how": "Die Gabel Stück für Stück mit einer Münze abklopfen und den Klang jeder Stelle mit dem einer Nachbarstelle vergleichen.",
+     "limit": "Dumpf oder hohl statt hell = Delamination möglich. Findet keine Haarrisse",
+     "cats": [
+      "Gabel"
+     ]
+    },
+    {
+     "id": "quartal.lenker_carbon_auf_delamination_abklopfen",
+     "name": "Lenker: Carbon auf Delamination abklopfen",
+     "tags": [
+      "CARBON"
+     ],
+     "how": "Den Lenker Stück für Stück mit einer Münze abklopfen und den Klang jeder Stelle mit dem einer Nachbarstelle vergleichen.",
+     "limit": "Dumpf oder hohl statt hell = Delamination möglich. Findet keine Haarrisse",
+     "cats": [
+      "Lenker"
+     ]
+    },
+    {
+     "id": "quartal.sattelstuetze_carbon_auf_delamination_abklopfen",
+     "name": "Sattelstütze: Carbon auf Delamination abklopfen",
+     "tags": [
+      "CARBON"
+     ],
+     "how": "Die Sattelstütze Stück für Stück mit einer Münze abklopfen und den Klang jeder Stelle mit dem einer Nachbarstelle vergleichen.",
+     "limit": "Dumpf oder hohl statt hell = Delamination möglich. Findet keine Haarrisse",
+     "cats": [
+      "Sattelstütze"
+     ]
+    },
+    {
+     "id": "quartal.kurbel_carbon_auf_delamination_abklopfen",
+     "name": "Kurbel: Carbon auf Delamination abklopfen",
+     "tags": [
+      "CARBON"
+     ],
+     "how": "Die Kurbel Stück für Stück mit einer Münze abklopfen und den Klang jeder Stelle mit dem einer Nachbarstelle vergleichen.",
+     "limit": "Dumpf oder hohl statt hell = Delamination möglich. Findet keine Haarrisse",
+     "cats": [
+      "Kurbel"
+     ]
+    },
+    {
+     "id": "quartal.vorbau_carbon_klemmbereich_mit_lupe_untersuchen",
+     "name": "Vorbau: Carbon-Klemmbereich mit Lupe untersuchen",
+     "tags": [
+      "CARBON"
+     ],
+     "how": "Den Klemmbereich des Vorbaus mit einer Lupe auf Kratzer und Risse untersuchen.",
+     "limit": "Kratzer bis in die Faser = Werkstatt",
+     "cats": [
+      "Vorbau"
+     ]
+    },
+    {
+     "id": "quartal.sattelstuetze_carbon_klemmbereich_mit_lupe_untersuchen",
+     "name": "Sattelstütze: Carbon-Klemmbereich mit Lupe untersuchen",
+     "tags": [
+      "CARBON"
+     ],
+     "how": "Den Klemmbereich der Sattelstütze mit einer Lupe auf Kratzer und Risse untersuchen.",
+     "limit": "Kratzer bis in die Faser = Werkstatt",
+     "cats": [
+      "Sattelstütze"
+     ]
+    },
+    {
+     "id": "quartal.lenker_carbon_klemmbereich_mit_lupe_untersuchen",
+     "name": "Lenker: Carbon-Klemmbereich mit Lupe untersuchen",
+     "tags": [
+      "CARBON"
+     ],
+     "how": "Den Klemmbereich des Lenkers mit einer Lupe auf Kratzer und Risse untersuchen.",
+     "limit": "Kratzer bis in die Faser = Werkstatt",
+     "cats": [
+      "Lenker"
+     ]
+    },
+    {
+     "id": "quartal.rahmen_carbon_bremssattelaufnahme_mit_lupe_untersuchen",
+     "name": "Rahmen: Carbon-Bremssattelaufnahme mit Lupe untersuchen",
+     "tags": [
+      "CARBON"
+     ],
+     "how": "Die Bremssattelaufnahme am Rahmen mit einer Lupe auf Kratzer und Risse untersuchen.",
+     "limit": "Kratzer bis in die Faser = Werkstatt",
+     "cats": [
+      "Rahmen"
+     ]
+    },
+    {
+     "id": "quartal.gabel_carbon_bremssattelaufnahme_mit_lupe_untersuchen",
+     "name": "Gabel: Carbon-Bremssattelaufnahme mit Lupe untersuchen",
+     "tags": [
+      "CARBON"
+     ],
+     "how": "Die Bremssattelaufnahme an der Gabel mit einer Lupe auf Kratzer und Risse untersuchen.",
+     "limit": "Kratzer bis in die Faser = Werkstatt",
+     "cats": [
+      "Gabel"
+     ]
+    },
+    {
+     "id": "quartal.vorbau_klemmschrauben_pruefen",
+     "name": "Vorbau: Klemmschrauben prüfen",
+     "how": "Das Anzugsdrehmoment aller Vorbauschrauben mit dem Drehmomentschlüssel über Kreuz prüfen.",
+     "limit": "Wert steht am Bauteil, meist 5 bis 6 Nm",
+     "cats": [
+      "Vorbau"
+     ]
+    },
+    {
+     "id": "quartal.lenker_sitz_in_der_klemmung_pruefen",
+     "name": "Lenker: Sitz in der Klemmung prüfen",
+     "how": "Den Lenker fest belasten und prüfen, dass er sich in der Klemmung nicht verdreht. Anschließend das Drehmoment der Klemmschrauben über Kreuz prüfen.",
+     "limit": "Wert steht am Bauteil, meist 5 bis 6 Nm",
+     "cats": [
+      "Lenker"
+     ]
+    },
+    {
+     "id": "quartal.sattelstuetze_sattelklemme_pruefen",
+     "name": "Sattelstütze: Sattelklemme prüfen",
+     "how": "Das Anzugsdrehmoment der Sattelklemmschraube mit dem Drehmomentschlüssel prüfen.",
+     "limit": "Meist 5 bis 8 Nm. Carbon nie ohne Schlüssel",
+     "cats": [
+      "Sattelstütze"
+     ]
+    },
+    {
+     "id": "quartal.sattel_festen_sitz_in_der_klemme_pruefen",
+     "name": "Sattel: festen Sitz in der Klemme prüfen",
+     "how": "Den Sattel seitlich und auf und ab belasten und auf Knacken oder Verdrehen achten. Anschließend das Drehmoment der Sattelklemme prüfen.",
+     "limit": "Meist 5 bis 8 Nm. Carbon nie ohne Schlüssel",
+     "cats": [
+      "Sattel"
+     ]
+    },
+    {
+     "id": "quartal.steckachse_pruefen",
+     "name": "Steckachse prüfen",
+     "how": "Das Anzugsdrehmoment der Steckachse mit dem Drehmomentschlüssel prüfen.",
+     "limit": "Meist 10 bis 15 Nm, Wert steht auf der Achse",
+     "cats": [
+      "Naben"
+     ],
+     "tags": [
+      "STECKACHSE"
+     ]
+    },
+    {
+     "id": "quartal.schnellspanner_pruefen",
+     "name": "Schnellspanner prüfen",
+     "how": "Den Schnellspannhebel schließen und dabei den Widerstand spüren. Anschließend das Rad seitlich rütteln, um den festen Sitz zu prüfen.",
+     "limit": "Rad wackelt oder Hebel schließt ohne Widerstand = nachstellen",
+     "cats": [
+      "Naben"
+     ],
+     "tags": [
+      "SCHNELLSPANNER"
+     ]
+    },
+    {
+     "id": "quartal.vollachse_pruefen",
+     "name": "Vollachse prüfen",
+     "how": "Die Achsmuttern mit dem Drehmomentschlüssel prüfen und kontrollieren, dass das Rad gerade im Ausfallende sitzt.",
+     "limit": "Meist 30 bis 40 Nm, Herstellerangabe beachten",
+     "cats": [
+      "Naben"
+     ],
+     "tags": [
+      "VOLLACHSE"
+     ]
+    },
+    {
+     "id": "quartal.achse_pruefen",
+     "name": "Achse prüfen",
+     "how": "Kontrollieren, dass die Achse richtig im Ausfallende sitzt, und das Rad seitlich rütteln, um Spiel festzustellen.",
+     "limit": "Wackelt das Rad = nachziehen bzw. nachstellen. Achstyp an der Nabe eintragen, dann erscheint der passende Punkt",
+     "cats": [
+      "Naben"
+     ],
+     "tags": [
+      "ACHSE_OFFEN"
+     ]
+    },
+    {
+     "id": "quartal.carbon_lenker",
+     "name": "Lenker: Sturzhistorie prüfen",
+     "tags": [
+      "CARBON"
+     ],
+     "how": "Überlegen, ob der Lenker bei einem früheren Sturz belastet wurde, und die Klemmstelle auf Kratzer untersuchen.",
+     "limit": "Nach Sturz auf den Lenker tauschen – Carbon zeigt Schäden nicht",
+     "cats": [
+      "Lenker"
+     ]
+    },
+    {
+     "id": "quartal.sattelstuetze_mindest_einstecktiefe_pruefen",
+     "name": "Sattelstütze: Mindest-Einstecktiefe prüfen",
+     "how": "Kontrollieren, dass die Markierung für die Mindest-Einstecktiefe an der Sattelstütze vollständig im Rahmen verschwindet.",
+     "limit": "Markierung muss verdeckt sein",
+     "cats": [
+      "Sattelstütze"
+     ]
+    },
+    {
+     "id": "quartal.steuersatz",
+     "name": "Steuersatz: Spiel prüfen",
+     "how": "Die Vorderbremse ziehen und das Rad vor und zurück wippen. Dabei einen Finger an die Fuge zwischen Steuersatz und Rahmen legen, um fühlbares Spiel festzustellen.",
+     "limit": "Jedes fühlbare Klacken = nachstellen: Vorbau lösen, Ahead-Kappe auf ca. 1 Nm, Vorbau wieder fest",
+     "cats": [
+      "Steuersatz"
+     ]
+    },
+    {
+     "id": "quartal.innenlager_spiel_pruefen",
+     "name": "Innenlager: Spiel prüfen",
+     "how": "Die Kurbel seitlich belasten und mit der anderen Hand am Rahmen fühlen, ob Spiel spürbar ist. Dabei die Pedale nicht anfassen.",
+     "limit": "Spiel = Lager oder Kurbelschraube. Knacken beim Treten: auch Pedale, Sattel, Steckachse prüfen",
+     "cats": [
+      "Innenlager"
+     ]
+    },
+    {
+     "id": "quartal.kurbel_spiel_und_kurbelschraube_pruefen",
+     "name": "Kurbel: Spiel und Kurbelschraube prüfen",
+     "how": "Die Kurbel seitlich belasten und mit der anderen Hand am Rahmen fühlen, ob Spiel spürbar ist. Dabei die Pedale nicht anfassen. Zusätzlich die Kurbelschraube auf festen Sitz prüfen.",
+     "limit": "Spiel = Lager oder Kurbelschraube. Knacken beim Treten: auch Pedale, Sattel, Steckachse prüfen",
+     "cats": [
+      "Kurbel"
+     ]
+    },
+    {
+     "id": "quartal.naben",
+     "name": "Naben: Lagerspiel prüfen",
+     "how": "Das Rad seitlich kippen und auf Spiel prüfen. Bei ausgebautem Rad die Achse drehen und auf rauen Lauf achten.",
+     "limit": "Rau oder Spiel: Konuslager nachstellen (selbst), Industrielager tauschen (Werkstatt)",
+     "cats": [
+      "Naben"
+     ]
+    },
+    {
+     "id": "quartal.pedale",
+     "name": "Pedale: Lagerspiel prüfen",
+     "how": "Die Pedalachse drehen und seitlich wackeln, um Lagerspiel und rauen Lauf festzustellen.",
+     "limit": "Rau oder Spiel = tauschen, Lagerservice selten wirtschaftlich",
+     "cats": [
+      "Pedale"
+     ]
+    },
+    {
+     "id": "quartal.schaltroellchen",
+     "name": "Schaltwerk: Schaltröllchen prüfen",
+     "tags": [
+      "KETTENSCHALTUNG"
+     ],
+     "how": "Die Schaltröllchen seitlich bewegen, um Spiel festzustellen, und die Zähne auf Verschleiß untersuchen.",
+     "limit": "Deutliches Spiel oder spitze Zähne = tauschen, ca. 15.000 km",
+     "cats": [
+      "Schaltwerk"
+     ]
+    },
+    {
+     "id": "quartal.mittelmotor_kurbelspiel",
+     "name": "Mittelmotor: Kurbelspiel prüfen",
+     "tags": [
+      "E-BIKE",
+      "MITTELMOTOR"
+     ],
+     "how": "Das Kurbelspiel wie beim Innenlager prüfen: Die Kurbel seitlich belasten und mit der anderen Hand am Rahmen fühlen.",
+     "limit": "Spiel sitzt oft im Motorlager, nicht im Innenlager",
+     "cats": [
+      "Motor"
+     ]
+    },
+    {
+     "id": "quartal.nabenmotor_nabe",
+     "name": "Nabenmotor: Lagerspiel, Freilauf und Kabel prüfen",
+     "tags": [
+      "E-BIKE",
+      "HECKMOTOR"
+     ],
+     "how": "Das Rad seitlich kippen, auf Lagerspiel prüfen und auf das Freilaufgeräusch hören. Das Kabel am Ausfallende und den Steckverbinder auf Scheuerstellen kontrollieren.",
+     "limit": "Lagerspiel oder gescheuertes Kabel = Werkstatt, das Lager sitzt im Motor",
+     "cats": [
+      "Motor"
+     ]
+    },
+    {
+     "id": "quartal.speichenspannung",
+     "name": "Laufrad: Speichenspannung prüfen",
+     "how": "Jede Speiche leicht anzupfen und den Klang mit dem der Nachbarspeichen vergleichen.",
+     "limit": "Eine deutlich tiefer = lose oder gebrochener Nippel",
+     "cats": [
+      "Laufrad",
+      "Felgen"
+     ]
+    },
+    {
+     "id": "quartal.seitenschlag",
+     "name": "Laufrad: Seitenschlag prüfen",
+     "how": "Einen Kabelbinder am Rahmen als Zeiger nutzen, das Rad drehen und die seitliche Abweichung der Felge zum Zeiger beobachten.",
+     "limit": "Mehr als 1 mm = zentrieren lassen",
+     "cats": [
+      "Laufrad",
+      "Felgen"
+     ]
+    },
+    {
+     "id": "quartal.hoehenschlag",
+     "name": "Laufrad: Höhenschlag prüfen",
+     "how": "Den Kabelbinder am Rahmen (Zeiger wie beim Seitenschlag) von oben auf die Felge ausrichten, das Rad drehen und die Abweichung nach oben und unten beobachten.",
+     "limit": "Mehr als 1 mm = Werkstatt",
+     "cats": [
+      "Laufrad",
+      "Felgen"
+     ]
+    },
+    {
+     "id": "quartal.felgenverschleiss_felgenbrem",
+     "name": "Felgen: Verschleiß an der Bremsflanke prüfen",
+     "tags": [
+      "FELGENBREMSE"
+     ],
+     "how": "Die Indikatorrille oder den Verschleißpunkt an der Bremsflanke suchen und ein Lineal quer auf die Flanke legen, um zu prüfen, ob die Flanke noch gerade ist.",
+     "limit": "Rille weg oder Flanke konkav = Felge sofort tauschen. Platzt sonst beim Aufpumpen",
+     "cats": [
+      "Felgen",
+      "Laufrad"
+     ]
+    },
+    {
+     "id": "quartal.reifen",
+     "name": "Reifen: Flanke, Profil und Alter prüfen",
+     "how": "Die Flanke des Reifens biegen und auf Risse prüfen, das Profil kontrollieren und das Alter anhand des Datumscodes auf der Reifenflanke feststellen.",
+     "limit": "Risse in der Flanke, Karkasse sichtbar, älter als 5 Jahre = tauschen",
+     "cats": [
+      "Reifen"
+     ]
+    },
+    {
+     "id": "quartal.reifendruck",
+     "name": "Reifen: Reifendruck messen",
+     "how": "Den Reifendruck mit einem Manometer messen. Der zulässige Bereich steht auf der Reifenflanke.",
+     "limit": "Basiswissen – aber messen, nicht drücken",
+     "cats": [
+      "Reifen"
+     ]
+    },
+    {
+     "id": "quartal.felgenband",
+     "name": "Felgen: Felgenband prüfen",
+     "how": "Beim Reifenwechsel das Felgenband ansehen und kontrollieren, dass es nicht verrutscht ist und kein Speichenloch sichtbar ist.",
+     "limit": "Verrutscht, Speichenloch sichtbar = tauschen",
+     "cats": [
+      "Felgen"
+     ]
+    },
+    {
+     "id": "quartal.belag_verglast_veroelt",
+     "name": "Bremsbeläge: verglast oder verölt?",
+     "tags": [
+      "SCHEIBENBREMSE"
+     ],
+     "how": "Die Oberfläche der Beläge ansehen. Spiegelnde Beläge oder eine kreischende oder schwach bremsende Bremse deuten auf verglaste oder verölte Beläge hin.",
+     "limit": "Anschleifen oder tauschen. Öl: Belag tauschen, Scheibe reinigen",
+     "cats": [
+      "Bremsbeläge",
+      "Bremsanlage"
+     ]
+    },
+    {
+     "id": "quartal.scheibendicke",
+     "name": "Bremsscheiben: Dicke messen",
+     "tags": [
+      "SCHEIBENBREMSE"
+     ],
+     "how": "Die Bremsscheibe entfetten und die Dicke des Reibrings an drei bis vier Stellen mit einem Messschieber messen.",
+     "limit": "Mindestdicke ist eingraviert. Shimano 1,5 mm · SRAM 1,55 mm (1,85er) bzw. 1,7 mm (2,0er) · Magura 1,6 mm · TRP 1,5 / 1,9 mm",
+     "cats": [
+      "Bremsscheiben",
+      "Bremsanlage"
+     ]
+    },
+    {
+     "id": "quartal.scheibe_ueberhitzt",
+     "name": "Bremsscheiben: Verfärbung durch Überhitzung prüfen",
+     "tags": [
+      "SCHEIBENBREMSE"
+     ],
+     "how": "Den Reibring der Bremsscheibe auf bläuliche oder dunkle Verfärbungen untersuchen.",
+     "limit": "Bläuliche Verfärbung = war zu heiß, Material geschwächt, tauschen",
+     "cats": [
+      "Bremsscheiben",
+      "Bremsanlage"
+     ]
+    },
+    {
+     "id": "quartal.scheibenschlag",
+     "name": "Bremsscheiben: Schlag prüfen",
+     "tags": [
+      "SCHEIBENBREMSE"
+     ],
+     "how": "Das Rad drehen und durch den Bremssattel schauen, ob die Scheibe an einer Stelle seitlich schlägt oder den Belag berührt.",
+     "limit": "Schleift 1× pro Umdrehung: Sattel ausrichten (selbst) oder Scheibe richten (Werkstatt)",
+     "cats": [
+      "Bremsscheiben",
+      "Bremsanlage"
+     ]
+    },
+    {
+     "id": "quartal.druckpunkt",
+     "name": "Bremsanlage: Druckpunkt prüfen",
+     "tags": [
+      "HYDRAULIK"
+     ],
+     "how": "Den Bremshebel dreimal hintereinander pumpen und prüfen, ob der Druckpunkt gleich bleibt und nicht schwammig wird.",
+     "limit": "Wandert oder schwammig = Luft im System = entlüften",
+     "cats": [
+      "Bremsanlage"
+     ]
+    },
+    {
+     "id": "quartal.kolben",
+     "name": "Bremsanlage: Kolben prüfen",
+     "tags": [
+      "HYDRAULIK"
+     ],
+     "how": "Die Beläge ausbauen und den Bremshebel nur leicht ziehen, um zu prüfen, ob beide Kolben gleichmäßig herauskommen. Ohne Beläge den Hebel nicht fest ziehen.",
+     "limit": "Ein Kolben kommt, der andere nicht = gangbar machen",
+     "cats": [
+      "Bremsanlage"
+     ]
+    },
+    {
+     "id": "quartal.leitungen",
+     "name": "Bremsanlage: Leitungen prüfen",
+     "tags": [
+      "HYDRAULIK"
+     ],
+     "how": "Die Bremsleitungen auf ihrer gesamten Länge entlang des Rahmens ansehen und auf Scheuerstellen und Knicke prüfen.",
+     "limit": "Scheuerstellen, Knick = Werkstatt",
+     "cats": [
+      "Bremsanlage"
+     ]
+    },
+    {
+     "id": "quartal.bremsfluessigkeit_alter",
+     "name": "Bremsanlage: Alter der Bremsflüssigkeit prüfen",
+     "tags": [
+      "HYDRAULIK"
+     ],
+     "how": "Im Wartungsprotokoll nachsehen, wann die Bremsflüssigkeit zuletzt gewechselt wurde.",
+     "limit": "Mineralöl (Shimano, Magura, Campagnolo) 2 Jahre · DOT (SRAM, Formula) 1 Jahr, zieht Wasser",
+     "cats": [
+      "Bremsanlage"
+     ]
+    },
+    {
+     "id": "quartal.entlueften_mineraloel",
+     "name": "Bremsanlage: Entlüften (Mineralöl)",
+     "tags": [
+      "HYDRAULIK",
+      "MINERALOEL"
+     ],
+     "how": "Die Bremse mit dem Entlüftungsset des Herstellers und nach dessen Anleitung entlüften.",
+     "limit": "Machbar, Set 30 bis 50 €. Erst an einem alten Rad üben",
+     "cats": [
+      "Bremsanlage"
+     ]
+    },
+    {
+     "id": "quartal.entlueften_dot",
+     "name": "Bremsanlage: Entlüften (DOT)",
+     "tags": [
+      "HYDRAULIK",
+      "DOT"
+     ],
+     "how": "Die Bremse mit dem Entlüftungsset des Herstellers und nach dessen Anleitung entlüften. Dabei Handschuhe tragen und Lack sowie Bremsbeläge vor der Bremsflüssigkeit schützen.",
+     "limit": "Kein DOT für Anfänger. Greift Haut und Lack an, ein Fehler heißt Bremse weg am Berg",
+     "cats": [
+      "Bremsanlage"
+     ]
+    },
+    {
+     "id": "quartal.felgenbremse_belaege",
+     "name": "Bremsbeläge: Verschleißrillen der Felgenbremse prüfen",
+     "tags": [
+      "FELGENBREMSE"
+     ],
+     "how": "Die Bremsbeläge ansehen und kontrollieren, ob die Verschleißrillen noch sichtbar sind.",
+     "limit": "Rillen weg = tauschen, 5 bis 10 € Paar",
+     "cats": [
+      "Bremsanlage",
+      "Bremsbeläge"
+     ]
+    },
+    {
+     "id": "quartal.kette_laufleistung",
+     "name": "Kette: Laufleistung prüfen",
+     "tags": [
+      "KETTENSCHALTUNG"
+     ],
+     "how": "Im Wartungsprotokoll nachsehen, wie viele Kilometer die Kette seit dem Einbau gelaufen ist.",
+     "limit": "6.000 bis 12.000 km, 12-fach eher 6.000",
+     "cats": [
+      "Kette"
+     ]
+    },
+    {
+     "id": "quartal.kassette",
+     "name": "Kassette: Zähne prüfen",
+     "tags": [
+      "KETTENSCHALTUNG"
+     ],
+     "how": "Die Zähne der Kassette von der Seite ansehen und prüfen, ob eine neue Kette darauf überspringt.",
+     "limit": "Haifischzähne oder Springen = tauschen. Ca. 18.000 km, Highend eher 12.000. Faustregel: 3 Ketten pro Kassette",
+     "cats": [
+      "Kassette"
+     ]
+    },
+    {
+     "id": "quartal.kassetten_verschlussring",
+     "name": "Kassette: Verschlussring prüfen",
+     "tags": [
+      "KETTENSCHALTUNG"
+     ],
+     "how": "Den Verschlussring der Kassette mit dem Kassettenabzieher und dem Drehmomentschlüssel auf festen Sitz prüfen. Das Anzugsdrehmoment beträgt 40 Nm.",
+     "limit": "Locker = Schaltung läuft unsauber, Kassette wackelt. Auch nach der Werkstatt prüfen",
+     "cats": [
+      "Kassette"
+     ]
+    },
+    {
+     "id": "quartal.kettenblatt",
+     "name": "Kettenblatt: Zähne prüfen",
+     "tags": [
+      "KETTENSCHALTUNG"
+     ],
+     "how": "Die Zähne des Kettenblatts ansehen und auf spitze oder asymmetrische Zahnform prüfen.",
+     "limit": "Tauschen, wenn eine neue Kette hakt",
+     "cats": [
+      "Kettenblatt"
+     ]
+    },
+    {
+     "id": "quartal.schaltauge",
+     "name": "Schaltauge: Ausrichtung prüfen",
+     "tags": [
+      "KETTENSCHALTUNG"
+     ],
+     "how": "Die Schaltauge-Lehre anschrauben und den Abstand zur Felge oben, unten, vorne und hinten messen.",
+     "limit": "Mehr als 4 mm Differenz = richten. Bei 12-fach reicht 1 mm für Schaltprobleme. Häufigste Ursache für „Schaltung geht nicht“",
+     "cats": [
+      "Schaltwerk"
+     ]
+    },
+    {
+     "id": "quartal.schaltwerk_spiel_und_feder_pruefen",
+     "name": "Schaltwerk: Spiel und Feder prüfen",
+     "tags": [
+      "KETTENSCHALTUNG"
+     ],
+     "how": "Die Schaltröllchen, die Feder und das Spiel im Parallelogramm des Schaltwerks prüfen. Dazu das Schaltwerk mit der Hand seitlich bewegen und auf Spiel achten.",
+     "limit": "Hält ca. 30.000 km, Feder oder Röllchen früher",
+     "cats": [
+      "Schaltwerk"
+     ]
+    },
+    {
+     "id": "quartal.umwerfer_spiel_im_parallelogramm_und_befestigung_pruefen",
+     "name": "Umwerfer: Spiel im Parallelogramm und Befestigung prüfen",
+     "tags": [
+      "KETTENSCHALTUNG"
+     ],
+     "how": "Das Spiel im Parallelogramm des Umwerfers und den festen Sitz der Klemmung am Rahmen prüfen.",
+     "limit": "Spiel oder Schleifen am Käfig = nachstellen oder tauschen",
+     "cats": [
+      "Umwerfer"
+     ]
+    },
+    {
+     "id": "quartal.schaltzuege_und_huellen_pruefen",
+     "name": "Schaltzüge und -hüllen prüfen",
+     "tags": [
+      "MECHANISCH"
+     ],
+     "how": "Die Gänge ohne Last durchschalten und dabei die Reibung in den Zügen fühlen. Den Innenzug an der Klemmung auf Ausfransen ansehen.",
+     "limit": "Zäh oder ausgefranst = tauschen, alle 2 Jahre oder 15.000 km",
+     "cats": [
+      "Schalthebel",
+      "Schaltwerk"
+     ]
+    },
+    {
+     "id": "quartal.bremszug_und_huelle_pruefen",
+     "name": "Bremszug und -hülle prüfen",
+     "tags": [
+      "MECHANISCH"
+     ],
+     "how": "Den Bremshebel ziehen und prüfen, ob er sauber zurückfedert. Den Innenzug an der Klemmung auf Ausfransen ansehen.",
+     "limit": "Zäh oder ausgefranst = tauschen, alle 2 Jahre oder 15.000 km",
+     "cats": [
+      "Bremsanlage"
+     ]
+    },
+    {
+     "id": "quartal.elektronisches_schaltwerk_akkustand_firmware_kontakte_und_ka",
+     "name": "Elektronisches Schaltwerk: Akkustand, Firmware, Kontakte und Kabel prüfen",
+     "tags": [
+      "ELEKTRONISCH"
+     ],
+     "how": "Den Akkustand des Schaltwerks in der Hersteller-App prüfen, den Firmware-Stand kontrollieren, bei Verfügbarkeit ein Update installieren und die Kontakte und Kabel ansehen.",
+     "limit": "–",
+     "cats": [
+      "Schaltwerk"
+     ]
+    },
+    {
+     "id": "quartal.elektronische_schalthebel_kontakte_und_kabel_pruefen",
+     "name": "Elektronische Schalthebel: Kontakte und Kabel prüfen",
+     "tags": [
+      "ELEKTRONISCH"
+     ],
+     "how": "Die Kontakte und Kabel der Schalthebel auf Beschädigungen und Korrosion ansehen.",
+     "limit": "Rad nie an die Hebel lehnen – die Mechanik im Hebel ist empfindlich",
+     "cats": [
+      "Schalthebel"
+     ]
+    },
+    {
+     "id": "quartal.riemenantrieb",
+     "name": "Riemen: Spannung und Zustand prüfen",
+     "tags": [
+      "RIEMEN"
+     ],
+     "how": "Die Riemenspannung mit der Hersteller-App (Klangmessung) oder einer Lehre prüfen. Den Riemen auf Risse ansehen und die Ritzel auf Verschleiß kontrollieren.",
+     "limit": "Riemen 20.000 bis 30.000 km, Ritzel verschleißen früher. Riemen nie knicken",
+     "cats": [
+      "Riemen"
+     ]
+    },
+    {
+     "id": "quartal.nabenschaltung",
+     "name": "Nabenschaltung: Ölwechsel",
+     "tags": [
+      "NABENSCHALTUNG"
+     ],
+     "how": "Das Öl der Nabenschaltung nach der Anleitung des Herstellers wechseln.",
+     "limit": "Rohloff 5.000 km · Shimano Alfine ca. 2 Jahre · Enviolo wartungsfrei",
+     "cats": [
+      "Naben"
+     ]
+    },
+    {
+     "id": "quartal.kette_schmieren",
+     "name": "Kette: schmieren",
+     "tags": [
+      "KETTE"
+     ],
+     "how": "Die Kette reinigen, dünn Kettenschmiermittel auftragen und überschüssiges Öl abwischen.",
+     "limit": "Kein WD-40 Multifunktionsspray auf die Kette – Kriechöl, kein Schmierstoff",
+     "cats": [
+      "Kette"
+     ]
+    },
+    {
+     "id": "quartal.akku_kontakte",
+     "name": "Akku: Kontakte prüfen",
+     "tags": [
+      "E-BIKE"
+     ],
+     "how": "Die Akkukontakte ansehen und prüfen, dass sie trocken und frei von Grünspan sind.",
+     "limit": "Nur säurefreies Kontaktspray, Polfett hauchdünn",
+     "cats": [
+      "Akku"
+     ]
+    },
+    {
+     "id": "quartal.akku_health",
+     "name": "Akku: Zyklen und Restkapazität prüfen",
+     "tags": [
+      "E-BIKE"
+     ],
+     "how": "In der App oder am Display die Ladezyklen und die Restkapazität des Akkus ablesen.",
+     "limit": "Unter 80 % = Ende in Sicht, unter 70 % = Reichweite halbiert",
+     "cats": [
+      "Akku"
+     ]
+    },
+    {
+     "id": "quartal.akku_halterung",
+     "name": "Akku: Halterung prüfen",
+     "tags": [
+      "E-BIKE"
+     ],
+     "how": "Prüfen, dass der Akku spielfrei in der Halterung sitzt und das Schloss sauber ist.",
+     "limit": "Klappern = Halterung nachziehen",
+     "cats": [
+      "Akku"
+     ]
+    },
+    {
+     "id": "quartal.motorbefestigung",
+     "name": "Motor: Befestigung prüfen",
+     "tags": [
+      "E-BIKE"
+     ],
+     "how": "Die Befestigungsschrauben des Motors ansehen und das am Bauteil angegebene Anzugsdrehmoment prüfen.",
+     "limit": "–",
+     "cats": [
+      "Motor"
+     ]
+    },
+    {
+     "id": "quartal.speed_sensor",
+     "name": "Motor: Speed-Sensor prüfen",
+     "tags": [
+      "E-BIKE"
+     ],
+     "how": "Den Abstand zwischen Magnet und Sensor prüfen und kontrollieren, dass beide fest sitzen.",
+     "limit": "Anzeige springt = Sensor oder Magnet",
+     "cats": [
+      "Motor"
+     ]
+    },
+    {
+     "id": "quartal.gabel_luftdruck_und_sag_pruefen",
+     "name": "Gabel: Luftdruck und SAG prüfen",
+     "tags": [
+      "FEDERUNG"
+     ],
+     "how": "Mit der Dämpferpumpe den Luftdruck der Gabel prüfen und den SAG (Einfederung im Stand) kontrollieren. Je nach Einsatz sind 20 bis 30 % üblich.",
+     "limit": "Wert aus der Tabelle des Herstellers",
+     "cats": [
+      "Gabel"
+     ]
+    },
+    {
+     "id": "quartal.daempfer_luftdruck_und_sag_pruefen",
+     "name": "Dämpfer: Luftdruck und SAG prüfen",
+     "tags": [
+      "FEDERUNG"
+     ],
+     "how": "Mit der Dämpferpumpe den Luftdruck des Dämpfers prüfen und den SAG (Einfederung im Stand) kontrollieren. Je nach Einsatz sind 20 bis 30 % üblich.",
+     "limit": "Wert aus der Tabelle des Herstellers",
+     "cats": [
+      "Dämpfer"
+     ]
+    },
+    {
+     "id": "quartal.standrohre",
+     "name": "Gabel: Standrohre prüfen",
+     "tags": [
+      "FEDERUNG"
+     ],
+     "how": "Die Standrohre ansehen und mit den Fingern auf Kratzer und einen dauerhaften Ölfilm prüfen.",
+     "limit": "Kratzer oder dauerhafter Ölfilm = Dichtung, Werkstatt",
+     "cats": [
+      "Gabel"
+     ]
+    },
+    {
+     "id": "quartal.gabel_dichtungen_reinigen",
+     "name": "Gabel: Dichtungen reinigen",
+     "tags": [
+      "FEDERUNG"
+     ],
+     "how": "Die Staubabstreifer der Gabel reinigen und einen Tropfen Gabelöl darauf geben.",
+     "limit": "–",
+     "cats": [
+      "Gabel"
+     ]
+    },
+    {
+     "id": "quartal.daempfer_dichtungen_reinigen",
+     "name": "Dämpfer: Dichtungen reinigen",
+     "tags": [
+      "FEDERUNG"
+     ],
+     "how": "Die Dichtungen am Dämpfer reinigen und einen Tropfen Gabelöl darauf geben.",
+     "limit": "–",
+     "cats": [
+      "Dämpfer"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "halbjahr",
+   "items": [
+    {
+     "id": "halbjahr.tubeless_milch_erneuern_somm",
+     "name": "Reifen: Tubeless-Milch erneuern",
+     "tags": [
+      "TUBELESS"
+     ],
+     "cats": [
+      "Reifen"
+     ],
+     "how": "Das Rad schütteln und mit dem Ohr am Reifen auf Gluckern hören. Im Zweifel den Ventilkern entfernen und mit einem Stäbchen prüfen, ob noch Dichtmilch im Reifen ist. Bei zu wenig Milch die Dichtmilch erneuern.",
+     "limit": "Kein Gluckern = trocken = kein Pannenschutz. Latexmilch hält 3 bis 6 Monate, im Sommer 2"
+    },
+    {
+     "id": "halbjahr.sattelstuetze_ausbauen_reinigen_und_fetten",
+     "name": "Sattelstütze: ausbauen, reinigen und fetten",
+     "cats": [
+      "Sattelstütze"
+     ],
+     "tags": [
+      "OHNE_CARBON"
+     ],
+     "how": "Die Sattelstütze aus dem Rahmen ziehen, Stütze und Sitzrohr reinigen und die Stütze dünn einfetten. Beim Einsetzen darauf achten, dass die Markierung für die Mindest-Einstecktiefe im Rahmen verschwindet.",
+     "limit": ""
+    },
+    {
+     "id": "halbjahr.sattelstuetze_ausbauen_reinigen_und_carbon_montagepaste_auft",
+     "name": "Sattelstütze: ausbauen, reinigen und Carbon-Montagepaste auftragen",
+     "cats": [
+      "Sattelstütze"
+     ],
+     "tags": [
+      "CARBON"
+     ],
+     "how": "Die Sattelstütze aus dem Rahmen ziehen, Stütze und Sitzrohr reinigen und Carbon-Montagepaste auf die Klemmbereiche auftragen. Beim Einsetzen die Klemmung mit dem vorgeschriebenen Drehmoment anziehen.",
+     "limit": ""
+    }
+   ]
+  },
+  {
+   "id": "jahr",
+   "items": [
+    {
+     "id": "quartal.software",
+     "name": "Antrieb: Software-Stand prüfen",
+     "tags": [
+      "E-BIKE"
+     ],
+     "how": "In der Hersteller-App prüfen, ob die Software des Antriebs auf dem aktuellen Stand ist.",
+     "limit": "Bosch, Shimano, Specialized: nur über Händler. Versender-Marken meist per App",
+     "cats": [
+      "Motor",
+      "Display"
+     ]
+    },
+    {
+     "id": "quartal.fehlerspeicher_diagnose",
+     "name": "Antrieb: Fehlerspeicher auslesen (Diagnose)",
+     "tags": [
+      "E-BIKE"
+     ],
+     "how": "Den Fehlerspeicher des Antriebs mit dem Diagnosewerkzeug des Herstellers auslesen oder in einer Fachwerkstatt auslesen lassen.",
+     "limit": "Nur mit Händler-Diagnosetool",
+     "cats": [
+      "Motor"
+     ]
+    },
+    {
+     "id": "quartal.service",
+     "name": "Dämpfer: Service nach 50 Betriebsstunden",
+     "tags": [
+      "FEDERUNG"
+     ],
+     "how": "Die Betriebsstunden des Dämpfers im Protokoll verfolgen und bei Erreichen von 50 Stunden den kleinen Service durchführen lassen.",
+     "limit": "50 h kleiner Service, 200 h großer Service",
+     "cats": [
+      "Dämpfer"
+     ]
+    }
+   ]
+  }
+ ],
+ "wear": [
+  {
+   "key": "kette",
+   "name": "Kette",
+   "limit": "0,5 % / 0,75 %",
+   "limits": [
+    0.5,
+    0.75
+   ],
+   "unit": "%",
+   "lp": [
+    "Verschleißgrenze (%)"
+   ],
+   "hideable": true,
+   "tags": [
+    "KETTENSCHALTUNG"
+   ],
+   "cats": [
+    "Kette"
+   ]
+  },
+  {
+   "key": "kettenblatt",
+   "name": "Kettenblatt",
+   "limit": "Zähne spitz oder asymmetrisch",
+   "unit": "km",
+   "hideable": true,
+   "cats": [
+    "Kettenblatt",
+    "Kurbel"
+   ]
+  },
+  {
+   "key": "riemen",
+   "name": "Riemen",
+   "limit": "Spannung laut Hersteller",
+   "unit": "Hz",
+   "hideable": true,
+   "cats": [
+    "Riemen"
+   ]
+  },
+  {
+   "key": "belag_v",
+   "name": "Bremsbelag vorne",
+   "limit": "1 mm",
+   "limits": [
+    1
+   ],
+   "unit": "mm",
+   "min": true,
+   "lp": [
+    "Mindestdicke (mm)"
+   ],
+   "cats": [
+    "Bremsbeläge",
+    "Bremsanlage"
+   ]
+  },
+  {
+   "key": "belag_h",
+   "name": "Bremsbelag hinten",
+   "limit": "1 mm",
+   "limits": [
+    1
+   ],
+   "unit": "mm",
+   "min": true,
+   "lp": [
+    "Mindestdicke (mm)"
+   ],
+   "cats": [
+    "Bremsbeläge",
+    "Bremsanlage"
+   ]
+  },
+  {
+   "key": "scheibe_v",
+   "name": "Bremsscheibe vorne",
+   "limit": "Gravur",
+   "unit": "mm",
+   "min": true,
+   "lp": [
+    "Mindestdicke (mm)"
+   ],
+   "hideable": true,
+   "cats": [
+    "Bremsscheiben",
+    "Bremsanlage"
+   ]
+  },
+  {
+   "key": "scheibe_h",
+   "name": "Bremsscheibe hinten",
+   "limit": "Gravur",
+   "unit": "mm",
+   "min": true,
+   "lp": [
+    "Mindestdicke (mm)"
+   ],
+   "hideable": true,
+   "cats": [
+    "Bremsscheiben",
+    "Bremsanlage"
+   ]
+  },
+  {
+   "key": "kassette",
+   "name": "Kassette",
+   "limit": "12.000–18.000 km",
+   "limits": [
+    12000,
+    18000
+   ],
+   "unit": "km",
+   "lp": [
+    "Verschleißgrenze (km)"
+   ],
+   "hideable": true,
+   "cats": [
+    "Kassette"
+   ]
+  },
+  {
+   "key": "milch",
+   "name": "Tubeless-Milch",
+   "limit": "3–6 Monate",
+   "limits": [
+    3,
+    6
+   ],
+   "unit": "Monate",
+   "hideable": true,
+   "cats": [
+    "Reifen"
+   ]
+  },
+  {
+   "key": "akku",
+   "name": "Akku Restkapazität",
+   "limit": "80 %",
+   "limits": [
+    80
+   ],
+   "unit": "%",
+   "min": true,
+   "lp": [
+    "Mindestkapazität (%)"
+   ],
+   "ebike": true,
+   "cats": [
+    "Akku"
+   ]
+  },
+  {
+   "key": "federung_v",
+   "name": "Federung vorne",
+   "limit": "50 h",
+   "limits": [
+    50
+   ],
+   "unit": "h",
+   "lp": [
+    "Service-Intervall (h)"
+   ],
+   "hideable": true,
+   "cats": [
+    "Gabel",
+    "Dämpfer"
+   ]
+  },
+  {
+   "key": "federung_h",
+   "name": "Federung hinten",
+   "limit": "50 h",
+   "limits": [
+    50
+   ],
+   "unit": "h",
+   "lp": [
+    "Service-Intervall (h)"
+   ],
+   "hideable": true,
+   "cats": [
+    "Dämpfer",
+    "Gabel"
+   ]
+  }
+ ]
+}
